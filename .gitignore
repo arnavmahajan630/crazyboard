@@ -1,0 +1,10 @@
+node_modules
+dist
+.playwright
+coverage
+.DS_Store
+.vscode
+*.log
+.agent
+.codex
+.gemini
